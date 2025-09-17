@@ -1,0 +1,161 @@
+/* Reset (light) */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+  background: #fff;
+  color: #202124;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Top navigation (header) */
+.topbar { padding: 12px 16px; }
+.topnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 980px;
+  margin: 0 auto;
+}
+.topnav .link {
+  color: #1a73e8;
+  text-decoration: none;
+  margin-right: 16px;
+  font-size: 14px;
+}
+.topnav-left { display:flex; align-items:center; }
+.topnav-right { display:flex; align-items:center; gap:12px; }
+
+.apps-btn {
+  border: none;
+  background: transparent;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #5f6368;
+}
+.apps-btn:hover { background: rgba(60,64,67,0.08); }
+
+.sign-in {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid #1a73e8;
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Main area center */
+.main {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 8vh;
+  text-align: center;
+}
+
+/* Logo recreated with colored spans */
+.logo { font-size: 92px; line-height: 1; margin-bottom: 24px; user-select: none; }
+.logo .g { display:inline-block; font-weight:700; font-family: "Product Sans", "Roboto", sans-serif; transform: translateY(0); }
+.logo .g1 { color:#4285F4; }
+.logo .g2 { color:#DB4437; }
+.logo .g3 { color:#F4B400; }
+.logo .g4 { color:#4285F4; }
+.logo .g5 { color:#0F9D58; }
+.logo .g6 { color:#DB4437; }
+
+/* Search area */
+.search-area { width: 100%; max-width: 640px; margin: 0 auto; display:flex; flex-direction:column; gap:18px; align-items:center; }
+
+.search-box {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #dfe1e5;
+  box-shadow: 0 1px 6px rgba(32,33,36,0.08);
+  border-radius: 24px;
+  display:flex;
+  align-items:center;
+  padding: 8px 12px;
+  transition: box-shadow .12s, border-color .12s;
+}
+.search-box:focus-within {
+  border-color: rgba(26,115,232,0.6);
+  box-shadow: 0 3px 12px rgba(26,115,232,0.12);
+}
+
+.search-icon { color: #9aa0a6; margin-right:8px; flex: 0 0 auto; }
+.search-input {
+  border: none;
+  outline: none;
+  flex: 1 1 auto;
+  font-size: 16px;
+  min-width: 0;
+}
+.mic-btn {
+  border: none;
+  background: transparent;
+  padding: 4px;
+  margin-left: 8px;
+  cursor: pointer;
+  color: #4285f4;
+}
+
+/* Buttons row */
+.buttons { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+.btn {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px 16px;
+  border-radius: 4px;
+  border: 1px solid #f1f3f4;
+  background: #f8f9fa;
+  cursor: pointer;
+  box-shadow: none;
+}
+.btn:hover { box-shadow: 0 1px 1px rgba(0,0,0,0.05); transform: translateY(-0.5px); }
+.btn.primary {
+  background: linear-gradient(#f8f9ff,#eaf1ff);
+  border-color: #d2e3fc;
+  color: #1a73e8;
+  font-weight: 500;
+}
+
+/* Small language line under search */
+.language-note { font-size: 13px; color: #5f6368; margin-top: 8px; }
+.language-note a { color: #1a73e8; text-decoration: none; margin: 0 6px; }
+
+/* Footer */
+.footer {
+  background: #f2f2f2;
+  padding: 12px 16px;
+  border-top: 1px solid #e4e4e4;
+}
+.footer-top {
+  max-width: 980px;
+  margin: 0 auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 8px 0;
+  gap: 12px;
+  flex-wrap:wrap;
+}
+.left-links, .right-links { display:flex; gap:14px; flex-wrap:wrap; }
+.footer a { color:#5f6368; font-size:14px; text-decoration:none; }
+.footer-bottom { max-width:980px; margin: 4px auto 0; display:flex; justify-content:flex-start; color:#5f6368; font-size:14px; }
+
+/* Responsive tweaks */
+@media (max-width: 520px) {
+  .logo { font-size: 64px; margin-bottom: 18px; }
+  .topnav { padding: 0 6px; }
+  .search-area { padding: 0 18px; }
+  .btn { padding: 8px 12px; font-size: 13px; }
+  .topnav-left .link { display:none; } /* hide left links on very small screens to mimic minimal top bar */
+}
